@@ -1,10 +1,9 @@
 import React, { useState, useEffect } from "react";
 import Menu from "../components/Nav/Nav";
 import About from "./Pages/About";
-import Featured from "./Pages/Featured";
-import Contact from "./Pages/Contact";
 import Footer from "./Nav/Footer";
 import Experience from "./Pages/Experience";
+import Portfolio from "./Pages/Portfolio";
 
 const Layout: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -42,8 +41,7 @@ const Layout: React.FC = () => {
           <div className="main-dashboard">
             <About />
             <Experience />
-            {/* <Featured />
-            <Contact /> */}
+            {/* <Portfolio /> */}
           </div>
           <Footer />
         </div>

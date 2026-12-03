@@ -1,1 +1,38 @@
+
+# Dependencies
 /node_modules
+/.pnp
+.pnp.js
+
+# Production builds
+/build
+/dist
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Testing
+/coverage
+
+# Sass generated files
+*.css.map
+
+# Miscellaneous
+/src/img

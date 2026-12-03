@@ -8,7 +8,7 @@ const About: React.FC = () => {
         <div className="pb-4">
           <div className="text-4xl font-bold">Ezra Highsmith</div>
           <div className="text-lg py-2">
-            Senior Software Engineer, Front-End
+            Senior Software Engineer
           </div>
           <ul className="flex flex-row space-x-3 flex-wrap">
             <li>
@@ -33,19 +33,13 @@ const About: React.FC = () => {
         </div>
 
         <p className="opacity-80">
-          Hey! I'm a passionate Senior Software Engineer with over
-          <span className="font-bold"> nine years </span>
-          of experience.
+          Hey! I'm a Senior Software Engineer with <span className="font-bold">12</span> years of experience building high-performance web applications, scalable architectures, and cross-platform solutions.
         </p>
         <p className="opacity-80 pt-2">
-          I enjoy building scalable, high-quality web applications, architecting
-          maintainable state management solutions, finding opportunities to
-          optimizing site performance and improve codebase structure. I have
-          experience with Test Driven Development, SEO, Accessibility, API
-          integration, GraphQL and Responsive Design.
+          I enjoy solving complex technical problems, designing maintainable systems, improving application performance, and finding better ways to build and ship software. My experience spans frontend and backend development, API integrations, CI/CD, automated testing, accessibility, SEO, and SQL/Python data pipelines.
         </p>
         <p className="opacity-80 pt-2">
-          I'm typically working with React, Typescript, Tailwind and Next.
+          I'm typically working with React, TypeScript, Next.js, Node.js, Kotlin, Python, and SQL. I enjoy exploring new technologies, working across the stack, and turning complex ideas into reliable, practical solutions.
         </p>
       </div>
     </div>

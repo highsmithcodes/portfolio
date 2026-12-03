@@ -17,106 +17,73 @@ const Experience: React.FC = () => {
               <p className="font-bold">{job.jobTitle}</p>
               <div>{job.years}</div>
               <p className="opacity-80">{job.description}</p>
-              {/* <ul className="flex flex-row space-x-3 pt-4">
-                {job.skills.map((skill, index) => (
-                  <li
-                    key={index}
-                    className="rounded-full bg-emerald-900 text-neutral-100 text-xs p-2"
-                  >
-                    {skill}
-                  </li>
-                ))}
-              </ul> */}
             </div>
           );
         })}
       </div>
 
-      <div className="columns">
-        <div className="column is-full text-left">
-          <a
-            className="text-sm font-bold"
-            target="_blank"
-            href="https://docs.google.com/document/d/17PEeQ9rQZ1vizUibxW_3h9rZ5s2FJTHHsoiZf8pCD3w/edit?usp=sharing"
-          >
-            View Full Resume{" "}
-            <i
-              className="fa-solid fa-arrow-up-right-from-square white"
-              style={{ fontSize: "14px", marginLeft: "5px" }}
-            ></i>
-          </a>
-        </div>
-      </div>
+
     </div>
   );
 };
 
 export default Experience;
 
+
 const jobData = [
   {
     company: "Midwest Tape",
     companyLink: "https://www.linkedin.com/company/midwesttape/",
-    jobTitle: "Senior Web Developer",
-    years: "2023 - Present",
-    description: `Develop, maintain, and improve complex eCommerce web applications and eReaders, collaborating with senior developers while ensuring quality and performance.
-    Write technical stories, create documentation, and implement scalable solutions for new and existing applications, leveraging best practices and identifying opportunities for code enhancements.`,
+    jobTitle: "Senior Engineer - Web",
+    years: "2024 - Present",
+    description: `Build and maintain web applications, cross-platform experiences, and internal analytics tools. Lead technical planning, mentor engineers, and deliver business-critical integrations, including OAuth, SSO, and Kotlin Multiplatform.`,
     skills: [
-      `HTML/CSS/Sass`,
-      "Javascript",
       "React",
-      "PHP",
-      "Github",
-      "Stripe",
-      "Shopify",
-      "CMS",
-      "MySQL",
+      "Next.js",
+      "TypeScript",
+      "Kotlin",
+      "Python",
+      "SQL",
+      "AWS",
+      "Redshift",
+      "GitHub Actions",
+      "CI/CD",
+      "Zustand",
+      "TanStack Query",
     ],
   },
   {
     company: "Twelve Three Media",
-    companyLink: "https://www.digitalmarketingcompany.com/",
-    jobTitle: "Lead Front-End Developer",
-    years: "2020 - 2023",
-    description: `Spearhead the development of websites, building themes, implementing
-            dynamic/customizable components, incorporating new user-facing
-            features and leverage a mobile-first design approach to enhance the
-            overall user experience. Collaborate closely with product managers,
-            designers, and operations teams to create intuitive user
-            experiences, optimizing site speed scores, and reduce page
-            abandonment rates.`,
+    companyLink: "https://www.linkedin.com/company/twelve-three-media/home/",
+    jobTitle: "Lead Front-End Engineer",
+    years: "2020 - 2024",
+    description: `Led front-end development of responsive websites using WordPress, React, and Next.js. Built reusable components, introduced GitHub CI/CD pipelines and Playwright testing, and managed deployments, hosting, DNS, and technical SEO.`,
     skills: [
-      `HTML/CSS/Sass`,
-      "Javascript",
       "React",
+      "Next.js",
+      "JavaScript",
+      "TypeScript",
+      "WordPress",
       "PHP",
-      "Github",
-      "Stripe",
-      "Shopify",
-      "CMS",
-      "MySQL",
+      "GitHub Actions",
+      "CI/CD",
+      "Playwright",
+      "REST APIs",
+      "SEO",
     ],
   },
   {
     company: "MJBiz Daily",
-    companyLink: "https://mjbizdaily.com/",
+    companyLink: "https://www.linkedin.com/company/mjbiz/home/",
     jobTitle: "Front-End Developer",
     years: "2019 - 2020",
-    description: `Created, modified, and maintained mutliple responsive websites.
-            Played a key role in the creation, delivery, maintenance, and
-            evolution of digital experiences. I managed and maintained
-            databases, hosting, and security, integrated e-commerce platforms
-            with various 3rd party systems, and built full e-commerce sites from
-            start to finish. I also introduced new front-end technologies and
-            participated in daily scrum meetings as part of an agile sprint
-            cycle.`,
+    description: `Developed responsive website features, reusable UI components, and interactive experiences for marketing campaigns and landing pages. Supported production releases, integrations, and ongoing website improvements.`,
     skills: [
-      `HTML/CSS/Sass`,
-      "Javascript",
+      "HTML/CSS/Sass",
+      "JavaScript",
       "React",
       "PHP",
-      "Github",
-      "CMS",
+      "WordPress",
       "D3.js",
       "APIs",
       "Jest",
@@ -124,26 +91,33 @@ const jobData = [
   },
   {
     company: "Cision",
-    companyLink: "https://www.cision.com/",
+    companyLink: "https://www.linkedin.com/company/cision/",
     jobTitle: "Front-End Developer",
     years: "2017 - 2019",
-    description: `Responsible for developing multiple client websites, meticulously
-            tailored to unique brand identities and business needs, ensuring
-            high-quality AA compliant and responsive user experiences. By
-            building reusable components and in-house templates, I optimized
-            development processes for greater efficiency.`,
-    skills: [`HTML/CSS/Sass`, "Javascript", "React", "PHP", "jQuery"],
+    description: `Developed responsive, WCAG AA-compliant client websites and reusable component systems, improving accessibility, maintainability, and consistency across projects.`,
+    skills: [
+      "HTML/CSS/Sass",
+      "JavaScript",
+      "React",
+      "PHP",
+      "jQuery",
+      "Accessibility",
+    ],
   },
   {
     company: "Church of Merch",
-    companyLink: "https://fineartprinting.la/",
-    jobTitle: "Developer",
+    companyLink: "https://www.linkedin.com/company/church-of-merch/",
+    jobTitle: "Front-End Developer",
     years: "2016 - 2017",
-    description: `Created responsive e-commerce sites, tailored to diverse clients'
-            requirements. Developed reusable code and templates that enhance
-            front-end performance. Proactively managed established codebases and
-            explored innovative frameworks to continually improve and elevate
-            existing sites.`,
-    skills: [`HTML/CSS/Sass`, "Javascript", "jQuery", "Ship Station"],
+    description: `Led end-to-end development of WordPress e-commerce websites, building reusable templates and custom functionality while managing front-end implementation and performance.`,
+    skills: [
+      "HTML/CSS/Sass",
+      "JavaScript",
+      "jQuery",
+      "PHP",
+      "WordPress",
+      "WooCommerce",
+    ],
   },
 ];
+

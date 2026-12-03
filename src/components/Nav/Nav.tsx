@@ -81,6 +81,6 @@ export default Menu;
 const navItems = [
   { path: "about", name: "About" },
   { path: "experience", name: "Experience" },
-  // { path: "featured", name: "Projects" },
+  // { path: "portfolio", name: "Portfolio" },
   // { path: "blog", name: "Blog" },
 ];
